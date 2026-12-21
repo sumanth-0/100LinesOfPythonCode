@@ -7,6 +7,7 @@ A simple Python application built using Tkinter to track the live prices of Bitc
 - Displays live cryptocurrency prices in USD.
 - Shows the price change and percentage change for Bitcoin and Ethereum.
 - Updates prices every 10 seconds.
+- Includes Nano (XNO) among the available cryptocurrencies.
 
 ## Requirements
 

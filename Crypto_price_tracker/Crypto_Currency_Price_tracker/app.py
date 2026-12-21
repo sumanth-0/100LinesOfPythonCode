@@ -23,7 +23,8 @@ AVAILABLE_CRYPTOS = {
     '5': ('dogecoin', 'Dogecoin', 'DOGE'),
     '6': ('polkadot', 'Polkadot', 'DOT'),
     '7': ('solana', 'Solana', 'SOL'),
-    '8': ('litecoin', 'Litecoin', 'LTC')
+    '8': ('litecoin', 'Litecoin', 'LTC'),
+    '9': ('nano', 'Nano', 'XNO')
 }
 
 def clear_screen():
